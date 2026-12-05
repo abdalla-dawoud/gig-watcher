@@ -1,23 +1,23 @@
-# Gig digest — 2026-12-04 08:22 UTC
+# Gig digest — 2026-12-05 08:07 UTC
 
 16 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
 
 
 ## Himalayas (16)
 
-- [Senior Program Manager, Talent Acquisition Strategy](https://himalayas.app/companies/dropbox/jobs/senior-program-manager-talent-acquisition-strategy-6379018780) — 2026-12-04 — `ai`
-- [Head of AI & Data (AI Architect / Data Engineer) (005-1548)](https://himalayas.app/companies/hunt-st/jobs/head-of-ai-data-ai-architect-data-engineer-005-1548) — 2026-12-04 — `ai`, `data`
-- [Staff Software Engineer](https://himalayas.app/companies/riverside-insights/jobs/staff-software-engineer) — 2026-12-04 — `data`
-- [DRG Auditor](https://himalayas.app/companies/enablecomp/jobs/drg-auditor) — 2026-12-04 — `automation`
-- [Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote](https://himalayas.app/companies/grafana-labs/jobs/staff-ai-engineer-grafana-ai-ml-united-kingdom-remote) — 2026-12-04 — `ai`
-- [AI Creative Intelligence Analyst - Eastern Europe](https://himalayas.app/companies/lifted-an-upwork-company/jobs/ai-creative-intelligence-analyst-eastern-europe-6753174468) — 2026-12-04 — `ai`
-- [Staff Engineer, Mobile](https://himalayas.app/companies/healthie/jobs/staff-engineer-mobile) — 2026-12-04 — `ai`
-- [Sr. Business Partner, Finance & Data Analytics](https://himalayas.app/companies/medical-air-services-association-inc/jobs/sr-business-partner-finance-data-analytics) — 2026-12-04 — `data`
-- [Finance AI Analyst](https://himalayas.app/companies/beacon-mobility/jobs/finance-ai-analyst) — 2026-12-04 — `ai`, `automation`
-- [AI Creative Intelligence Analysts - Northern Europe](https://himalayas.app/companies/lifted-an-upwork-company/jobs/ai-creative-intelligence-analysts-northern-europe-8138340706) — 2026-12-04 — `ai`
-- [Field Marketing Manager (North America, West)](https://himalayas.app/companies/pigment/jobs/field-marketing-manager-north-america-west) — 2026-12-04 — `ai`
-- [Senior AI Engineer - Grafana AI/ML | Ireland | Remote](https://himalayas.app/companies/grafana-labs/jobs/senior-ai-engineer-grafana-ai-ml-ireland-remote) — 2026-12-04 — `ai`
-- [Services Business Dev Mgr, Microsoft AI Productivity Solutions](https://himalayas.app/companies/insight-enterprises-inc/jobs/services-business-dev-mgr-microsoft-ai-productivity-solutions) — 2026-12-04 — `ai`
-- [Business Development Director](https://himalayas.app/companies/welo-global/jobs/business-development-director) — 2026-12-04 — `data`
-- [Senior QA Software Engineer, Networking](https://himalayas.app/companies/nvidia/jobs/senior-qa-software-engineer-networking) — 2026-12-04 — `python`, `automation`
-- [Marketing Automation Manager](https://himalayas.app/companies/cookie-information/jobs/marketing-automation-manager) — 2026-12-04 — `ai`, `automation`
+- [Head of Sales HeyBrain - Middle East](https://himalayas.app/companies/chaingpt/jobs/head-of-sales-heybrain-middle-east) — 2026-12-05 — `ai`
+- [Co-Founder & CEO - AI Content Intelligence for Professional Services](https://himalayas.app/companies/futuresight/jobs/co-founder-ceo-ai-content-intelligence-for-professional-services) — 2026-12-05 — `ai`
+- [Pathologist](https://himalayas.app/companies/handshake/jobs/pathologist) — 2026-12-05 — `ai`
+- [Staff Automation Engineer](https://himalayas.app/companies/avalara/jobs/staff-automation-engineer-9506338090) — 2026-12-05 — `ai`, `automation`
+- [Associate Director, Google, North America Partner Growth - US Remote (Plano, TX,](https://himalayas.app/companies/nttdata/jobs/associate-director-google-north-america-partner-growth-us-remote-plano-tx) — 2026-12-05 — `data`
+- [Senior Account Executive, Western US](https://himalayas.app/companies/onyx-security/jobs/senior-account-executive-western-us) — 2026-12-05 — `ai`
+- [Test Automation Engineer - Senior](https://himalayas.app/companies/general-dynamics-information-technology/jobs/test-automation-engineer-senior-4886146482) — 2026-12-05 — `automation`
+- [Integration Developer Senior](https://himalayas.app/companies/general-dynamics-information-technology/jobs/integration-developer-senior-5851875994) — 2026-12-05 — `data`
+- [Physics Expert (Mexico)](https://himalayas.app/companies/handshake/jobs/physics-expert-mexico) — 2026-12-05 — `ai`
+- [Client Account Executive (Remote, US)](https://himalayas.app/companies/syniti/jobs/client-account-executive-remote-us-622296313) — 2026-12-05 — `data`
+- [IDR Arbitrator](https://himalayas.app/companies/commence-llc/jobs/idr-arbitrator) — 2026-12-05 — `data`
+- [Senior Software Engineer – LLM Evaluation (US/Canada/WEU based)](https://himalayas.app/companies/turing/jobs/senior-software-engineer-llm-evaluation-us-canada-weu-based) — 2026-12-05 — `llm`, `data`
+- [Gameplay AI Programmer](https://himalayas.app/companies/pole-to-win-international/jobs/gameplay-ai-programmer) — 2026-12-05 — `ai`
+- [Chemistry Expert (UK)](https://himalayas.app/companies/handshake/jobs/chemistry-expert-uk) — 2026-12-05 — `ai`
+- [Senior Platform Engineer - AI Resilience & Security Enhancements (Contract)](https://himalayas.app/companies/form3/jobs/senior-platform-engineer-ai-resilience-security-enhancements-contract) — 2026-12-05 — `ai`
+- [Co-Founder & CEO - AI E-commerce Operations System](https://himalayas.app/companies/futuresight/jobs/co-founder-ceo-ai-e-commerce-operations-system-2238133652) — 2026-12-05 — `ai`
