@@ -1,32 +1,28 @@
-# Gig digest — 2026-12-06 08:05 UTC
+# Gig digest — 2026-12-07 08:29 UTC
 
-25 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
+21 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
 
 
-## Himalayas (25)
+## Himalayas (21)
 
-- [Business Continuity Senior Manager (Remote Home, GB)](https://himalayas.app/companies/atos/jobs/business-continuity-senior-manager-remote-home-gb) — 2026-12-06 — `ai`
-- [Chief Accounting Officer](https://himalayas.app/companies/securonix/jobs/chief-accounting-officer) — 2026-12-06 — `ai`
-- [IT Service & Application Manager (m/w/d)](https://himalayas.app/companies/karriere-bei-der-motel-one-group-gemeinsam-wachsen/jobs/it-service-application-manager-m-w-d) — 2026-12-06 — `data`
-- [Applied Mathematics Specialist - Fully Remote | Upto $90/hr](https://himalayas.app/companies/mercor/jobs/applied-mathematics-specialist-fully-remote-upto-90-hr) — 2026-12-06 — `ai`
-- [Software Engineer III](https://himalayas.app/companies/ai2io/jobs/software-engineer-iii) — 2026-12-06 — `ai`, `automation`
-- [Marketing Team Lead (B2G & B2B Enterprise)](https://himalayas.app/companies/trg-research-and-development/jobs/marketing-team-lead-b2g-b2b-enterprise) — 2026-12-06 — `ai`, `data`
-- [Senior Principal AI Integrations Engineer](https://himalayas.app/companies/vertex-pharmaceuticals/jobs/senior-principal-ai-integrations-engineer) — 2026-12-06 — `ai`
-- [Italian Data Collection Projects | Sigma AI](https://himalayas.app/companies/sigma/jobs/italian-data-collection-projects-sigma-ai) — 2026-12-06 — `ai`, `data`
-- [Backend Engineer – Node.js / NestJS](https://himalayas.app/companies/the-hr-ally/jobs/backend-engineer-node-js-nestjs) — 2026-12-06 — `backend`
-- [Military Aircraft Data Analyst](https://himalayas.app/companies/redhorse/jobs/military-aircraft-data-analyst) — 2026-12-06 — `data`
-- [Senior Engineer, Lead Data and Integration](https://himalayas.app/companies/cardinal-health/jobs/senior-engineer-lead-data-and-integration) — 2026-12-06 — `data`
-- [AI Game Designer](https://himalayas.app/companies/vira-games/jobs/ai-game-designer) — 2026-12-06 — `ai`
-- [Senior Backend Engineer](https://himalayas.app/companies/bcd-travel/jobs/senior-backend-engineer) — 2026-12-06 — `backend`
-- [Junior E-Commerce Manager (m/w/d)](https://himalayas.app/companies/krieg/jobs/junior-e-commerce-manager-m-w-d) — 2026-12-06 — `junior`
-- [SAP BW Consultant](https://himalayas.app/companies/lupus-consulting-zrt/jobs/sap-bw-consultant) — 2026-12-06 — `data`
-- [Logistics Manager](https://himalayas.app/companies/handshake/jobs/logistics-manager) — 2026-12-06 — `ai`
-- [Databricks- Data Engineer | Senior](https://himalayas.app/companies/compass-uol/jobs/databricks-data-engineer-senior-8652460701) — 2026-12-06 — `ai`, `data`
-- [Political Science Expert](https://himalayas.app/companies/handshake/jobs/political-science-expert) — 2026-12-06 — `ai`
-- [Junior Sales Development Representative (m/w/d)](https://himalayas.app/companies/imsm-com/jobs/junior-sales-development-representative-m-w-d) — 2026-12-06 — `junior`
-- [IT Database Administrator (DBA)](https://himalayas.app/companies/d-ploy/jobs/it-database-administrator-dba) — 2026-12-06 — `data`
-- [Social Work & Community Services Professional (Domain Expert)](https://himalayas.app/companies/micro1/jobs/social-work-community-services-professional-domain-expert-9626023731) — 2026-12-06 — `ai`
-- [Creative Professional (Domain Expert)](https://himalayas.app/companies/micro1/jobs/creative-professional-domain-expert-571695213) — 2026-12-06 — `ai`
-- [Teacher (US/CAN based)](https://himalayas.app/companies/micro1/jobs/teacher-us-can-based-2258258030) — 2026-12-06 — `ai`
-- [Customer Success Manager - Higher Ed](https://himalayas.app/companies/youscience/jobs/customer-success-manager-higher-ed) — 2026-12-06 — `data`
-- [Pre-construction Manager](https://himalayas.app/companies/handshake/jobs/pre-construction-manager) — 2026-12-06 — `ai`
+- [Data Visualization Engineer (Power BI)](https://himalayas.app/companies/amerisourcebergen/jobs/data-visualization-engineer-power-bi) — 2026-12-07 — `data`
+- [Senior Manager-Platforms & Automation](https://himalayas.app/companies/american-specialty-health-inc/jobs/senior-manager-platforms-automation) — 2026-12-07 — `ai`, `automation`, `data`
+- [Federal Business Development & Capture Manager - AI Technologies](https://himalayas.app/companies/jst/jobs/federal-business-development-capture-manager-ai-technologies) — 2026-12-07 — `ai`
+- [Data Scientist, Databricks and Mosaic AI](https://himalayas.app/companies/opendatajobs/jobs/data-scientist-databricks-and-mosaic-ai) — 2026-12-07 — `ai`, `data`
+- [New Truck Sales Representative - Emergency Vehicles](https://himalayas.app/companies/pstc/jobs/new-truck-sales-representative-emergency-vehicles) — 2026-12-07 — `data`
+- [Media Search Analyst - English speakers in United States](https://himalayas.app/companies/telus-digital/jobs/media-search-analyst-english-speakers-in-united-states) — 2026-12-07 — `ai`
+- [Workflow & Data Optimization Manager](https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/workflow-data-optimization-manager) — 2026-12-07 — `data`
+- [Remote Data Analyst – Software Asset Management (VA ESOM)](https://himalayas.app/companies/kentro/jobs/remote-data-analyst-software-asset-management-va-esom) — 2026-12-07 — `data`
+- [Senior AI Engineer - GenAI/LLM (all genders)](https://himalayas.app/companies/dein-einstieg-bei-der-init-ag/jobs/senior-ai-engineer-genai-llm-all-genders-7955103784) — 2026-12-07 — `ai`, `llm`
+- [Director, AI Enablement](https://himalayas.app/companies/energyhub/jobs/director-ai-enablement) — 2026-12-07 — `ai`
+- [Advogado(a) Contencioso Tributário (Junior/Pleno)](https://himalayas.app/companies/lbca-lee-brock-camargo-advogados/jobs/advogado-a-contencioso-tributario-junior-pleno) — 2026-12-07 — `junior`
+- [Staff Product Designer, Growth & Activation](https://himalayas.app/companies/engine/jobs/staff-product-designer-growth-activation) — 2026-12-07 — `ai`
+- [Partner Manager](https://himalayas.app/companies/valsoft-corporation/jobs/partner-manager-2032924156) — 2026-12-07 — `ai`
+- [Data Engineer (m/f/d)](https://himalayas.app/companies/jedox/jobs/data-engineer-m-f-d) — 2026-12-07 — `data`
+- [Internal Auditor](https://himalayas.app/companies/doximity/jobs/internal-auditor) — 2026-12-07 — `ai`
+- [FBS Data Engineer](https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-4212071181) — 2026-12-07 — `data`
+- [VP, Legal and Compliance](https://himalayas.app/companies/safelyyou/jobs/vp-legal-and-compliance) — 2026-12-07 — `ai`
+- [Oracle Database Administrator SSO](https://himalayas.app/companies/jst/jobs/oracle-database-administrator-sso) — 2026-12-07 — `data`
+- [Senior Commercial Operations Manager - Data Center](https://himalayas.app/companies/ge-vernova/jobs/senior-commercial-operations-manager-data-center) — 2026-12-07 — `data`
+- [Customer Engineering Manager](https://himalayas.app/companies/willow-technologies-llc/jobs/customer-engineering-manager) — 2026-12-07 — `data`
+- [Senior Node.js Developer (Belgium)](https://himalayas.app/companies/flosum/jobs/senior-node-js-developer-belgium-8307577628) — 2026-12-07 — `data`
