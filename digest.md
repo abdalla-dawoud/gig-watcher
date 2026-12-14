@@ -1,24 +1,21 @@
-# Gig digest — 2026-12-13 08:51 UTC
+# Gig digest — 2026-12-14 09:25 UTC
 
-17 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
+14 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
 
 
-## Himalayas (17)
+## Himalayas (14)
 
-- [AWS Technical Architect](https://himalayas.app/companies/neuraflash/jobs/aws-technical-architect-5458162373) — 2026-12-13 — `ai`
-- [Sr. FinOps Consultant - AI Economics](https://himalayas.app/companies/shi-international-corp/jobs/sr-finops-consultant-ai-economics) — 2026-12-13 — `ai`
-- [Product Engineer](https://himalayas.app/companies/visor-ai/jobs/product-engineer) — 2026-12-13 — `ai`
-- [Enterprise Account Executive, EU](https://himalayas.app/companies/workera/jobs/enterprise-account-executive-eu) — 2026-12-13 — `ai`
-- [Manager, AEO & GEO Strategy](https://himalayas.app/companies/knotch/jobs/manager-aeo-geo-strategy) — 2026-12-13 — `ai`
-- [Technical Consultant (Japanese Speaking)](https://himalayas.app/companies/anaqua/jobs/technical-consultant-japanese-speaking) — 2026-12-13 — `data`
-- [Arabic Speaking Go Coding Evaluation Specialist](https://himalayas.app/companies/welocalize/jobs/arabic-speaking-go-coding-evaluation-specialist-7472572736) — 2026-12-13 — `ai`, `arabic`
-- [Associate Director of Program Management](https://himalayas.app/companies/cleanspark/jobs/associate-director-of-program-management) — 2026-12-13 — `data`
-- [FullStack developer](https://himalayas.app/companies/making-sense/jobs/fullstack-developer) — 2026-12-13 — `python`, `ai`
-- [Integration Specialist - Canada](https://himalayas.app/companies/prosci/jobs/integration-specialist-canada) — 2026-12-13 — `data`
-- [Senior Data Engineer | Remote in Mexico](https://himalayas.app/companies/gsb-solutions/jobs/senior-data-engineer-remote-in-mexico) — 2026-12-13 — `python`, `data`
-- [IC2 - Cloud Application Support Engineer](https://himalayas.app/companies/kion/jobs/ic2-cloud-application-support-engineer) — 2026-12-13 — `ai`
-- [AI Solutions Engineer](https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer) — 2026-12-13 — `ai`
-- [Specialist Seller, Enterprise Select (Route Planning)](https://himalayas.app/companies/samsara/jobs/specialist-seller-enterprise-select-route-planning) — 2026-12-13 — `data`
-- [Information Entry Clerk](https://himalayas.app/companies/trehab/jobs/information-entry-clerk) — 2026-12-13 — `entry`
-- [Freelance YouTube Presenter & Editor (AI-first B2B SaaS, UGC-style)](https://himalayas.app/companies/tidio/jobs/freelance-youtube-presenter-editor-ai-first-b2b-saas-ugc-style) — 2026-12-13 — `ai`
-- [Senior QA Automation Engineer - C++](https://himalayas.app/companies/caesars-sportsbook/jobs/senior-qa-automation-engineer-c) — 2026-12-13 — `automation`
+- [Senior Data Scientist](https://himalayas.app/companies/veralto/jobs/senior-data-scientist-2508709303) — 2026-12-14 — `data`
+- [Quality & Insights Specialist (Customer Support & AI)](https://himalayas.app/companies/yomali-labs-limited/jobs/quality-insights-specialist-customer-support-ai) — 2026-12-14 — `ai`
+- [Global Legislation AI Optimisation Lead](https://himalayas.app/companies/relx/jobs/global-legislation-ai-optimisation-lead) — 2026-12-14 — `ai`
+- [Medical Review Specialist V](https://himalayas.app/companies/empower-ai-inc/jobs/medical-review-specialist-v) — 2026-12-14 — `ai`
+- [Campaign Manager](https://himalayas.app/companies/moot/jobs/campaign-manager) — 2026-12-14 — `data`
+- [GPU Programming Expert - Fully Remote | Upto $120/hr](https://himalayas.app/companies/mercor/jobs/gpu-programming-expert-fully-remote-upto-120-hr-4317758450) — 2026-12-14 — `ai`
+- [Senior AI-assisted DevOps Engineer](https://himalayas.app/companies/improvado/jobs/senior-ai-assisted-devops-engineer-8426363131) — 2026-12-14 — `ai`
+- [Data Administrator (US)](https://himalayas.app/companies/fertility-bridge/jobs/data-administrator-us) — 2026-12-14 — `data`
+- [Marketing Specialist](https://himalayas.app/companies/ensabill/jobs/marketing-specialist) — 2026-12-14 — `data`
+- [Key Account Manager Security & Access Solutions (m/f/d) Building Automation](https://himalayas.app/companies/honeywell-international-inc/jobs/key-account-manager-security-access-solutions-m-f-d-building-automation-4273823812) — 2026-12-14 — `automation`
+- [Technical Success Manager](https://himalayas.app/companies/darktrace/jobs/technical-success-manager) — 2026-12-14 — `ai`
+- [Data Product Manager](https://himalayas.app/companies/habitat-health/jobs/data-product-manager) — 2026-12-14 — `data`
+- [Junior Accountant](https://himalayas.app/companies/cordatus-resource-group/jobs/junior-accountant) — 2026-12-14 — `junior`
+- [Research Engineer](https://himalayas.app/companies/clever-recruiting/jobs/research-engineer) — 2026-12-14 — `ai`, `llm`
