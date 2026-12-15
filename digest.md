@@ -1,21 +1,23 @@
-# Gig digest — 2026-12-14 09:25 UTC
+# Gig digest — 2026-12-15 08:53 UTC
 
-14 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
+16 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
 
 
-## Himalayas (14)
+## Himalayas (16)
 
-- [Senior Data Scientist](https://himalayas.app/companies/veralto/jobs/senior-data-scientist-2508709303) — 2026-12-14 — `data`
-- [Quality & Insights Specialist (Customer Support & AI)](https://himalayas.app/companies/yomali-labs-limited/jobs/quality-insights-specialist-customer-support-ai) — 2026-12-14 — `ai`
-- [Global Legislation AI Optimisation Lead](https://himalayas.app/companies/relx/jobs/global-legislation-ai-optimisation-lead) — 2026-12-14 — `ai`
-- [Medical Review Specialist V](https://himalayas.app/companies/empower-ai-inc/jobs/medical-review-specialist-v) — 2026-12-14 — `ai`
-- [Campaign Manager](https://himalayas.app/companies/moot/jobs/campaign-manager) — 2026-12-14 — `data`
-- [GPU Programming Expert - Fully Remote | Upto $120/hr](https://himalayas.app/companies/mercor/jobs/gpu-programming-expert-fully-remote-upto-120-hr-4317758450) — 2026-12-14 — `ai`
-- [Senior AI-assisted DevOps Engineer](https://himalayas.app/companies/improvado/jobs/senior-ai-assisted-devops-engineer-8426363131) — 2026-12-14 — `ai`
-- [Data Administrator (US)](https://himalayas.app/companies/fertility-bridge/jobs/data-administrator-us) — 2026-12-14 — `data`
-- [Marketing Specialist](https://himalayas.app/companies/ensabill/jobs/marketing-specialist) — 2026-12-14 — `data`
-- [Key Account Manager Security & Access Solutions (m/f/d) Building Automation](https://himalayas.app/companies/honeywell-international-inc/jobs/key-account-manager-security-access-solutions-m-f-d-building-automation-4273823812) — 2026-12-14 — `automation`
-- [Technical Success Manager](https://himalayas.app/companies/darktrace/jobs/technical-success-manager) — 2026-12-14 — `ai`
-- [Data Product Manager](https://himalayas.app/companies/habitat-health/jobs/data-product-manager) — 2026-12-14 — `data`
-- [Junior Accountant](https://himalayas.app/companies/cordatus-resource-group/jobs/junior-accountant) — 2026-12-14 — `junior`
-- [Research Engineer](https://himalayas.app/companies/clever-recruiting/jobs/research-engineer) — 2026-12-14 — `ai`, `llm`
+- [Pre-sales Consultant, Philippines](https://himalayas.app/companies/biocatch/jobs/pre-sales-consultant-philippines) — 2026-12-15 — `machine learning`
+- [Senior Product Manager (Kestra Cloud)](https://himalayas.app/companies/kestra-technologies/jobs/senior-product-manager-kestra-cloud) — 2026-12-15 — `ai`, `automation`, `data`
+- [Junior Supplier Quality Engineer (Remote, México) (Aguascalientes, MX)](https://himalayas.app/companies/capgemini-technology-services/jobs/junior-supplier-quality-engineer-remote-mexico-aguascalientes-mx) — 2026-12-15 — `junior`
+- [Launch your own AI product: monthly allowance from day one + profit share](https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share) — 2026-12-15 — `ai`
+- [Strategic Account Manager](https://himalayas.app/companies/iea-infrastructure-and-energy-alternatives/jobs/strategic-account-manager) — 2026-12-15 — `data`
+- [Full-Stack Developer with AI/ML Expertise](https://himalayas.app/companies/cxaidekick/jobs/full-stack-developer-with-ai-ml-expertise) — 2026-12-15 — `ai`
+- [Service Desk Agent with German (part-time, remote) (Bucuresti, B, RO)](https://himalayas.app/companies/nttdata/jobs/service-desk-agent-with-german-part-time-remote-bucuresti-b-ro) — 2026-12-15 — `data`
+- [Finance Director](https://himalayas.app/companies/backline-alliance/jobs/finance-director) — 2026-12-15 — `ai`
+- [Junior DevOps](https://himalayas.app/companies/nimber/jobs/junior-devops) — 2026-12-15 — `junior`
+- [Executive Director](https://himalayas.app/companies/the-center-for-shared-ai-prosperity/jobs/executive-director) — 2026-12-15 — `ai`
+- [Senior Analyst, Procurement - Remote (Charlotte, NC, US, 28277)](https://himalayas.app/companies/xpo/jobs/senior-analyst-procurement-remote-charlotte-nc-us-28277) — 2026-12-15 — `data`
+- [Data Engineer - Databricks (Remote, México) (Aguascalientes, MX)](https://himalayas.app/companies/capgemini-technology-services/jobs/data-engineer-databricks-remote-mexico-aguascalientes-mx) — 2026-12-15 — `data`
+- [Senior CAD Engineer](https://himalayas.app/companies/aether/jobs/senior-cad-engineer) — 2026-12-15 — `ai`
+- [Senior Forward Deployed Engineer (Sydney, AU)](https://himalayas.app/companies/capgemini-technology-services/jobs/senior-forward-deployed-engineer-sydney-au) — 2026-12-15 — `ai`
+- [Lead Data Engineer - Distributed Processing Platform (Singapore, SG)](https://himalayas.app/companies/capgemini-technology-services/jobs/lead-data-engineer-distributed-processing-platform-singapore-sg) — 2026-12-15 — `data`
+- [Research Assistant](https://himalayas.app/companies/psychotech-work/jobs/research-assistant) — 2026-12-15 — `data`
