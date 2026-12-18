@@ -1,29 +1,30 @@
-# Gig digest — 2026-12-17 07:46 UTC
+# Gig digest — 2026-12-18 07:49 UTC
 
-22 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
+23 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
 
 
-## Himalayas (22)
+## Himalayas (23)
 
-- [[Contractor] Senior QA Engineer (Desktop and Web)](https://himalayas.app/companies/ckl/jobs/contractor-senior-qa-engineer-desktop-and-web) — 2026-12-17 — `ai`, `data`
-- [AI/ML Software Engineer](https://himalayas.app/companies/guidehouse/jobs/ai-ml-software-engineer) — 2026-12-17 — `ai`, `chatbot`
-- [Senior Test Automation Engineer](https://himalayas.app/companies/arctiq/jobs/senior-test-automation-engineer) — 2026-12-17 — `ai`, `automation`, `data`
-- [SR SOFTWARE DEV CONSULTANT I-INDIA (HOME, IN, 560094)](https://himalayas.app/companies/centurylink/jobs/sr-software-dev-consultant-i-india-home-in-560094) — 2026-12-17 — `data`
-- [Senior, Data Analyst - Crime Analytics](https://himalayas.app/companies/walmart-com/jobs/senior-data-analyst-crime-analytics) — 2026-12-17 — `data`
-- [Sr. Manager, Enterprise Customer Success - Select](https://himalayas.app/companies/samsara/jobs/sr-manager-enterprise-customer-success-select) — 2026-12-17 — `data`
-- [Senior Information Security Management Specialist](https://himalayas.app/companies/global/jobs/senior-information-security-management-specialist) — 2026-12-17 — `data`
-- [Staff Product Data Analyst - Cars + Flights](https://himalayas.app/companies/engine/jobs/staff-product-data-analyst-cars-flights) — 2026-12-17 — `ai`, `data`
-- [AI/ML Engineer](https://himalayas.app/companies/kyivstar/jobs/ai-ml-engineer) — 2026-12-17 — `ai`
-- [Director, AI Solutions - Sales](https://himalayas.app/companies/five9/jobs/director-ai-solutions-sales) — 2026-12-17 — `ai`
-- [Manager, Supply Chain Management](https://himalayas.app/companies/walmart-com/jobs/manager-supply-chain-management) — 2026-12-17 — `data`
-- [Generative AI Associate Japanese Speaking - Flexible Hours](https://himalayas.app/companies/innodata/jobs/generative-ai-associate-japanese-speaking-flexible-hours-7835990260) — 2026-12-17 — `ai`, `data`
-- [Data Scientist - Child Welfare Analytics](https://himalayas.app/companies/icf/jobs/data-scientist-child-welfare-analytics) — 2026-12-17 — `data`
-- [Project Manager](https://himalayas.app/companies/fluent-trade-technologies/jobs/project-manager) — 2026-12-17 — `data`
-- [Forward Deployed Engineer (AI Agent)](https://himalayas.app/companies/cresta/jobs/forward-deployed-engineer-ai-agent-836397922) — 2026-12-17 — `ai`
-- [Business Analyst with Data Background - EU Institution 90% remote](https://himalayas.app/companies/nrb-group/jobs/business-analyst-with-data-background-eu-institution-90-remote) — 2026-12-17 — `data`
-- [Core Account Executive](https://himalayas.app/companies/samsara/jobs/core-account-executive) — 2026-12-17 — `data`
-- [AI Performance Evaluator, Film, Theatre & Animation | Spanish Language Expertise](https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-spanish-language-expertise) — 2026-12-17 — `ai`, `machine learning`
-- [Staff Software Engineer, Cloud, Direct Revenue (AI Native)](https://himalayas.app/companies/life360/jobs/staff-software-engineer-cloud-direct-revenue-ai-native) — 2026-12-17 — `ai`
-- [Staff Software Engineer, Backend (AI Enablement)](https://himalayas.app/companies/affirm/jobs/staff-software-engineer-backend-ai-enablement) — 2026-12-17 — `ai`, `backend`
-- [Creative Director, Fashion](https://himalayas.app/companies/power-digital-marketing/jobs/creative-director-fashion) — 2026-12-17 — `ai`
-- [Forward-Deployed Attorney](https://himalayas.app/companies/general-legal/jobs/forward-deployed-attorney) — 2026-12-17 — `ai`
+- [Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator (Korean Language)](https://himalayas.app/companies/volga-partners/jobs/labor-payroll-hr-compliance-specialist-sme-ai-evaluator-korean-language-791647586) — 2026-12-18 — `ai`
+- [Chinese Language | Legal Subject Matter Expert (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/chinese-language-legal-subject-matter-expert-sme-ai-evaluator-6948999292) — 2026-12-18 — `ai`
+- [Machine Learning Engineer (m/f/d)](https://himalayas.app/companies/aktiia-sa/jobs/machine-learning-engineer-m-f-d) — 2026-12-18 — `machine learning`
+- [Korean Language Data Contributor (Multimodal) – Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/korean-language-data-contributor-multimodal-freelance-ai-trainer-project) — 2026-12-18 — `ai`, `data`
+- [AI Principal InfoSec Engineer](https://himalayas.app/companies/improvado/jobs/ai-principal-infosec-engineer-9442535440) — 2026-12-18 — `ai`
+- [Security Risk and Compliance Analyst](https://himalayas.app/companies/unqork/jobs/security-risk-and-compliance-analyst) — 2026-12-18 — `ai`
+- [Security Solutions Engineer](https://himalayas.app/companies/nebius/jobs/security-solutions-engineer) — 2026-12-18 — `ai`
+- [Senior Verification Engineer, SoC](https://himalayas.app/companies/nvidia/jobs/senior-verification-engineer-soc) — 2026-12-18 — `ai`
+- [French Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator](https://himalayas.app/companies/volga-partners/jobs/french-language-tax-accounting-auditing-specialist-sme-ai-evaluator-6752614990) — 2026-12-18 — `ai`
+- [Tax, Accounting & Auditing Specialist (SME) - AI Evaluator (Korean Language)](https://himalayas.app/companies/volga-partners/jobs/tax-accounting-auditing-specialist-sme-ai-evaluator-korean-language) — 2026-12-18 — `ai`
+- [Senior Clinical Data Abstractor - NSQIP - Part Time](https://himalayas.app/companies/mro-corp/jobs/senior-clinical-data-abstractor-nsqip-part-time) — 2026-12-18 — `data`
+- [Cybersecurity Analytics Automation Engineer](https://himalayas.app/companies/applaudo/jobs/cybersecurity-analytics-automation-engineer) — 2026-12-18 — `automation`, `data`
+- [Junior AI Developer - Remoto](https://himalayas.app/companies/buzzmn/jobs/junior-ai-developer-remoto) — 2026-12-18 — `junior`, `ai`
+- [Desarrollador/a Backend Python & Agentes IA](https://himalayas.app/companies/irium/jobs/desarrollador-a-backend-python-agentes-ia) — 2026-12-18 — `python`, `backend`
+- [Program Manager](https://himalayas.app/companies/liftoff-llc/jobs/program-manager) — 2026-12-18 — `ai`
+- [Lifecycle Marketing Manager](https://himalayas.app/companies/contrarian-thinking/jobs/lifecycle-marketing-manager) — 2026-12-18 — `data`
+- [Performance Marketing Manger](https://himalayas.app/companies/praktika/jobs/performance-marketing-manger) — 2026-12-18 — `ai`
+- [Data Engineer – Legal Entity Platform (AWS / Snowflake) (102)](https://himalayas.app/companies/opsbrasil-servicos-cloud-ltda/jobs/data-engineer-legal-entity-platform-aws-snowflake-102) — 2026-12-18 — `ai`, `data`
+- [Commissioning Subject Matter Expert – Controls](https://himalayas.app/companies/iren/jobs/commissioning-subject-matter-expert-controls) — 2026-12-18 — `ai`, `data`
+- [VP of Growth](https://himalayas.app/companies/abax-health/jobs/vp-of-growth) — 2026-12-18 — `data`
+- [Freelance Transcriptionist - German (Bulgaria)](https://himalayas.app/companies/perle/jobs/freelance-transcriptionist-german-bulgaria) — 2026-12-18 — `ai`, `data`
+- [Sr. Director, Technical Program Management - AI Systems](https://himalayas.app/companies/crowdstrike/jobs/sr-director-technical-program-management-ai-systems) — 2026-12-18 — `ai`
+- [[BFS] Senior Software Engineer (Python)](https://himalayas.app/companies/software-mind/jobs/bfs-senior-software-engineer-python) — 2026-12-18 — `python`
