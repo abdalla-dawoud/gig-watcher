@@ -1,22 +1,19 @@
-# Gig digest — 2026-12-19 07:37 UTC
+# Gig digest — 2026-12-20 07:40 UTC
 
-15 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
+12 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
 
 
-## Himalayas (15)
+## Himalayas (12)
 
-- [Junior Databricks Engineer](https://himalayas.app/companies/edgewater-federal-solutions/jobs/junior-databricks-engineer) — 2026-12-19 — `junior`, `data`
-- [Client Director, Europe (f/m/d) - Remote Germany](https://himalayas.app/companies/otera/jobs/client-director-europe-f-m-d-remote-germany) — 2026-12-19 — `ai`
-- [Founding Member of Technical Staff - Civil Engineer](https://himalayas.app/companies/aran-industries/jobs/founding-member-of-technical-staff-civil-engineer) — 2026-12-19 — `automation`, `data`
-- [Senior Manager of AI Engineering](https://himalayas.app/companies/nucleus-financial/jobs/senior-manager-of-ai-engineering) — 2026-12-19 — `ai`
-- [Manager, Curriculum (AI)](https://himalayas.app/companies/kodekloud/jobs/manager-curriculum-ai) — 2026-12-19 — `ai`
-- [SAP C4C Developer (V1 & V2)](https://himalayas.app/companies/keyrus-tn/jobs/sap-c4c-developer-v1-v2) — 2026-12-19 — `ai`
-- [Mechanical Technical Lead](https://himalayas.app/companies/critical-facility-group/jobs/mechanical-technical-lead) — 2026-12-19 — `data`
-- [Lead Technical Program Manager](https://himalayas.app/companies/workiva/jobs/lead-technical-program-manager) — 2026-12-19 — `ai`, `automation`
-- [Transformation Consultant](https://himalayas.app/companies/baxter-planning/jobs/transformation-consultant) — 2026-12-19 — `data`
-- [Senior Lead Supply Chain Operations Manager (Remote, US)](https://himalayas.app/companies/centurylink/jobs/senior-lead-supply-chain-operations-manager-remote-us) — 2026-12-19 — `ai`, `data`
-- [Backend Engineer](https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511) — 2026-12-19 — `ai`, `backend`
-- [Video Data Entry Specialist (LATAM)](https://himalayas.app/companies/micro1/jobs/video-data-entry-specialist-latam-7422442810) — 2026-12-19 — `entry`, `data`
-- [AI Developer](https://himalayas.app/companies/nucleus-financial/jobs/ai-developer) — 2026-12-19 — `ai`
-- [Cyber Security Incident Response Specialist (remote/contract based) (Bucharest,](https://himalayas.app/companies/quality-ai/jobs/cyber-security-incident-response-specialist-remote-contract-based-bucharest) — 2026-12-19 — `ai`
-- [Cyber Security Automation Test Engineer (Buenos Aires, AR, C1057AAE)](https://himalayas.app/companies/quality-ai/jobs/cyber-security-automation-test-engineer-buenos-aires-ar-c1057aae) — 2026-12-19 — `ai`, `automation`
+- [Customer Success Manager](https://himalayas.app/companies/airslate/jobs/customer-success-manager) — 2026-12-20 — `automation`
+- [Senior Sales Operations Analyst](https://himalayas.app/companies/fortive/jobs/senior-sales-operations-analyst) — 2026-12-20 — `data`
+- [Arquiteto de Soluções Mobile](https://himalayas.app/companies/popcode-servicos-de-tecnologia-da-informacao-ltda/jobs/arquiteto-de-solucoes-mobile) — 2026-12-20 — `backend`
+- [Associate Manager – Provider Development](https://himalayas.app/companies/fortive/jobs/associate-manager-provider-development) — 2026-12-20 — `automation`
+- [AI Technologist - Data Engineer](https://himalayas.app/companies/lumen-technologies/jobs/ai-technologist-data-engineer) — 2026-12-20 — `ai`, `data`
+- [Partner Program Senior Manager](https://himalayas.app/companies/lumen-technologies/jobs/partner-program-senior-manager) — 2026-12-20 — `ai`, `data`
+- [Senior Finance Analyst](https://himalayas.app/companies/lumen-technologies/jobs/senior-finance-analyst) — 2026-12-20 — `ai`, `data`
+- [Admin Cloud Database](https://himalayas.app/companies/empower-com/jobs/admin-cloud-database) — 2026-12-20 — `data`
+- [Freelance Trainer – AI Automation (Creative Industry)](https://himalayas.app/companies/startsteps-digital-education-gmbh/jobs/freelance-trainer-ai-automation-creative-industry) — 2026-12-20 — `ai`, `automation`
+- [Senior Lead Cloud Security & Identity Architect](https://himalayas.app/companies/lumen-technologies/jobs/senior-lead-cloud-security-identity-architect) — 2026-12-20 — `ai`, `data`
+- [National Field Resource Manager](https://himalayas.app/companies/nortek-data-center-cooling-llc/jobs/national-field-resource-manager) — 2026-12-20 — `data`
+- [Senior Data Migration Analyst](https://himalayas.app/companies/northrop-grumman/jobs/senior-data-migration-analyst) — 2026-12-20 — `data`
