@@ -1,19 +1,24 @@
-# Gig digest — 2026-12-20 07:40 UTC
+# Gig digest — 2026-12-21 08:13 UTC
 
-12 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
+17 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
 
 
-## Himalayas (12)
+## Himalayas (17)
 
-- [Customer Success Manager](https://himalayas.app/companies/airslate/jobs/customer-success-manager) — 2026-12-20 — `automation`
-- [Senior Sales Operations Analyst](https://himalayas.app/companies/fortive/jobs/senior-sales-operations-analyst) — 2026-12-20 — `data`
-- [Arquiteto de Soluções Mobile](https://himalayas.app/companies/popcode-servicos-de-tecnologia-da-informacao-ltda/jobs/arquiteto-de-solucoes-mobile) — 2026-12-20 — `backend`
-- [Associate Manager – Provider Development](https://himalayas.app/companies/fortive/jobs/associate-manager-provider-development) — 2026-12-20 — `automation`
-- [AI Technologist - Data Engineer](https://himalayas.app/companies/lumen-technologies/jobs/ai-technologist-data-engineer) — 2026-12-20 — `ai`, `data`
-- [Partner Program Senior Manager](https://himalayas.app/companies/lumen-technologies/jobs/partner-program-senior-manager) — 2026-12-20 — `ai`, `data`
-- [Senior Finance Analyst](https://himalayas.app/companies/lumen-technologies/jobs/senior-finance-analyst) — 2026-12-20 — `ai`, `data`
-- [Admin Cloud Database](https://himalayas.app/companies/empower-com/jobs/admin-cloud-database) — 2026-12-20 — `data`
-- [Freelance Trainer – AI Automation (Creative Industry)](https://himalayas.app/companies/startsteps-digital-education-gmbh/jobs/freelance-trainer-ai-automation-creative-industry) — 2026-12-20 — `ai`, `automation`
-- [Senior Lead Cloud Security & Identity Architect](https://himalayas.app/companies/lumen-technologies/jobs/senior-lead-cloud-security-identity-architect) — 2026-12-20 — `ai`, `data`
-- [National Field Resource Manager](https://himalayas.app/companies/nortek-data-center-cooling-llc/jobs/national-field-resource-manager) — 2026-12-20 — `data`
-- [Senior Data Migration Analyst](https://himalayas.app/companies/northrop-grumman/jobs/senior-data-migration-analyst) — 2026-12-20 — `data`
+- [AI Engineer Intern (India)](https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india) — 2026-12-21 — `ai`
+- [Founding GTM (Europe)](https://himalayas.app/companies/hypeon-ai/jobs/founding-gtm-europe) — 2026-12-21 — `ai`
+- [Founding GTM (UK)](https://himalayas.app/companies/hypeon-ai/jobs/founding-gtm-uk) — 2026-12-21 — `ai`
+- [Founding GTM (US)](https://himalayas.app/companies/hypeon-ai/jobs/founding-gtm-us) — 2026-12-21 — `ai`
+- [Manager, Data Analytics](https://himalayas.app/companies/walmart-com/jobs/manager-data-analytics) — 2026-12-21 — `data`
+- [(USA) Principal, Product Manager - Trip Experience and DSP](https://himalayas.app/companies/walmart-com/jobs/usa-principal-product-manager-trip-experience-and-dsp) — 2026-12-21 — `data`
+- [Agentic AI Software Engineer](https://himalayas.app/companies/knowit-group/jobs/agentic-ai-software-engineer) — 2026-12-21 — `ai`
+- [Corporate Finance & Financial Modeling Expert - REMOTE](https://himalayas.app/companies/elitebrain/jobs/corporate-finance-financial-modeling-expert-remote) — 2026-12-21 — `data`
+- [Junior DevOps Engineer](https://himalayas.app/companies/miratech/jobs/junior-devops-engineer) — 2026-12-21 — `junior`
+- [SAP Retail Store Operations Technology Senior Manager](https://himalayas.app/companies/accenture/jobs/sap-retail-store-operations-technology-senior-manager) — 2026-12-21 — `ai`
+- [#1054 - Data Scientist (Real-World Data & AI)](https://himalayas.app/companies/venon-solutions/jobs/1054-data-scientist-real-world-data-ai) — 2026-12-21 — `ai`, `data`
+- [Product Operations Manager](https://himalayas.app/companies/fortive/jobs/product-operations-manager-3448448276) — 2026-12-21 — `automation`
+- [Sales Representative/ Closer - Remote @ Marketing.MBA](https://himalayas.app/companies/creator-group/jobs/sales-representative-closer-remote-marketing-mba) — 2026-12-21 — `ai`, `data`
+- [Regional Sales Manager France](https://himalayas.app/companies/pentera/jobs/regional-sales-manager-france) — 2026-12-21 — `ai`
+- [Customer Success Manager](https://himalayas.app/companies/fortive/jobs/customer-success-manager-6823502005) — 2026-12-21 — `automation`
+- [Sr. Director of Product, Procurement](https://himalayas.app/companies/fortive/jobs/sr-director-of-product-procurement) — 2026-12-21 — `data`
+- [Facilities Consultant - Architectural (Canada) Fully Bilingual in French/English](https://himalayas.app/companies/fortive/jobs/facilities-consultant-architectural-canada-fully-bilingual-in-french-english) — 2026-12-21 — `data`
