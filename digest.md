@@ -1,25 +1,31 @@
-# Gig digest — 2026-12-27 07:41 UTC
+# Gig digest — 2026-12-28 17:22 UTC
 
-18 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
+24 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
 
 
-## Himalayas (18)
+## Himalayas (24)
 
-- [Cloud Database Specialist / Data Architect](https://himalayas.app/companies/leidos/jobs/cloud-database-specialist-data-architect) — 2026-12-27 — `data`
-- [US Adult with Health Insurance - Freelance AI Data Contributor](https://himalayas.app/companies/mindrift/jobs/us-adult-with-health-insurance-freelance-ai-data-contributor-9956112846) — 2026-12-27 — `ai`, `data`
-- [Database Administrator (Senior)](https://himalayas.app/companies/leidos/jobs/database-administrator-senior) — 2026-12-27 — `data`
-- [Bilingual Content Analyst - Fully Remote | Upto $20/hr Part-time](https://himalayas.app/companies/mercor/jobs/bilingual-content-analyst-fully-remote-upto-20-hr-part-time) — 2026-12-27 — `ai`
-- [Enterprise Account Executive, Expansion](https://himalayas.app/companies/officespace-software/jobs/enterprise-account-executive-expansion-8006002001) — 2026-12-27 — `ai`
-- [Desarrollador Semi Senior Bizagi](https://himalayas.app/companies/nttdata/jobs/desarrollador-semi-senior-bizagi) — 2026-12-27 — `data`
-- [Clinical Supply Chain Planning & AI Transformation Consultant](https://himalayas.app/companies/accenture/jobs/clinical-supply-chain-planning-ai-transformation-consultant) — 2026-12-27 — `ai`
-- [Manager - Proyectos de Hyperautomatización](https://himalayas.app/companies/nttdata/jobs/manager-proyectos-de-hyperautomatizacion) — 2026-12-27 — `data`
-- [Senior Forward Deployed Solution Engineer](https://himalayas.app/companies/spectro-cloud/jobs/senior-forward-deployed-solution-engineer) — 2026-12-27 — `ai`
-- [Senior QA Automation Engineer](https://himalayas.app/companies/munich-ventures/jobs/senior-qa-automation-engineer-2096402171) — 2026-12-27 — `automation`
-- [Bilingual Evaluator - Fully Remote | Upto $50/hr](https://himalayas.app/companies/mercor/jobs/bilingual-evaluator-fully-remote-upto-50-hr) — 2026-12-27 — `ai`
-- [Desarrollador Fullstack (Java 11 + Angular)](https://himalayas.app/companies/nttdata/jobs/desarrollador-fullstack-java-11-angular) — 2026-12-27 — `data`
-- [Ingeniero de Datos Junior](https://himalayas.app/companies/nttdata/jobs/ingeniero-de-datos-junior) — 2026-12-27 — `junior`
-- [AWS Connect Engineer](https://himalayas.app/companies/allcloud/jobs/aws-connect-engineer) — 2026-12-27 — `ai`
-- [Machine Learning Engineer I](https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-i) — 2026-12-27 — `machine learning`, `data`
-- [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://himalayas.app/companies/exadel/jobs/senior-full-stack-software-engineer-react-node-js-typescript) — 2026-12-27 — `ai`
-- [Event Manager, Webinars and Conferences](https://himalayas.app/companies/officespace-software/jobs/event-manager-webinars-and-conferences) — 2026-12-27 — `ai`
-- [Animation Performance Consultant - Expert](https://himalayas.app/companies/mercor/jobs/animation-performance-consultant-expert) — 2026-12-27 — `ai`
+- [Customer Engagement Executive - Pub Sec EAST](https://himalayas.app/companies/lumen-technologies/jobs/customer-engagement-executive-pub-sec-east) — 2026-12-28 — `ai`, `data`
+- [Real Estate Data Entry Operator](https://himalayas.app/companies/better-homes-and-gardens-real-estate-advantage-realty/jobs/real-estate-data-entry-operator-5328013651) — 2026-12-28 — `entry`, `data`
+- [Data Engineer](https://himalayas.app/companies/brd-holding/jobs/data-engineer) — 2026-12-28 — `data`
+- [Artemis AI Data Rater - French (Belgium)](https://himalayas.app/companies/welo-global/jobs/artemis-ai-data-rater-french-belgium) — 2026-12-28 — `ai`, `data`
+- [Solution Consultant, Iberia](https://himalayas.app/companies/omilia/jobs/solution-consultant-iberia) — 2026-12-28 — `ai`
+- [Senior Full Stack JS Engineer](https://himalayas.app/companies/ninetwothree-ai-studio/jobs/senior-full-stack-js-engineer) — 2026-12-28 — `ai`
+- [Junior Software Engineer | Remote](https://himalayas.app/companies/360dialog/jobs/junior-software-engineer-remote) — 2026-12-28 — `junior`
+- [Senior AI-Native Engineer | Remote](https://himalayas.app/companies/360dialog/jobs/senior-ai-native-engineer-remote) — 2026-12-28 — `ai`
+- [Internal AI Automation Specialist (Claude) | Remote](https://himalayas.app/companies/360dialog/jobs/internal-ai-automation-specialist-claude-remote) — 2026-12-28 — `ai`, `automation`
+- [General Counsel](https://himalayas.app/companies/micro1/jobs/general-counsel-8714865610) — 2026-12-28 — `ai`
+- [Business Development Manager (SaaS/ Mining / Sales/ Remote) - Canada](https://himalayas.app/companies/gatesource-hr/jobs/business-development-manager-saas-mining-sales-remote-canada) — 2026-12-28 — `machine learning`
+- [Senior AI Engineer](https://himalayas.app/companies/apoddo-llp/jobs/senior-ai-engineer) — 2026-12-28 — `ai`
+- [Senior Software Engineer- Agentic Platform & Integrations (Full Stack)](https://himalayas.app/companies/samsara/jobs/senior-software-engineer-agentic-platform-integrations-full-stack) — 2026-12-28 — `data`
+- [PPC specialist (Google, Meta Ads)](https://himalayas.app/companies/rapiddev/jobs/ppc-specialist-google-meta-ads) — 2026-12-28 — `ai`
+- [Customer Success Manager, Harness Advisor](https://himalayas.app/companies/goharness/jobs/customer-success-manager-harness-advisor) — 2026-12-28 — `ai`
+- [Senior Backend Engineer, Data Platform](https://himalayas.app/companies/goharness/jobs/senior-backend-engineer-data-platform) — 2026-12-28 — `backend`, `data`
+- [Cloud Services Software Engineer](https://himalayas.app/companies/nvidia/jobs/cloud-services-software-engineer) — 2026-12-28 — `ai`
+- [Member of Technical Staff, Model Training (infra & platform)](https://himalayas.app/companies/micro1/jobs/member-of-technical-staff-model-training-infra-platform) — 2026-12-28 — `ai`
+- [5-Axis & Mill-Turn CAM Expert (Autodesk Fusion)](https://himalayas.app/companies/micro1/jobs/5-axis-mill-turn-cam-expert-autodesk-fusion) — 2026-12-28 — `ai`
+- [Junior ETL-Developer / Business Analyst m/w/d - Remote - deutschlandweit](https://himalayas.app/companies/23data-gmbh/jobs/junior-etl-developer-business-analyst-m-w-d-remote-deutschlandweit) — 2026-12-28 — `junior`, `data`
+- [Data Specialist (Part Time)](https://himalayas.app/companies/m-i-enterprise/jobs/data-specialist-part-time) — 2026-12-28 — `data`
+- [Senior Consultant / Software Engineer Java m/w/d - remote - deutschlandweit](https://himalayas.app/companies/23data-gmbh/jobs/senior-consultant-software-engineer-java-m-w-d-remote-deutschlandweit) — 2026-12-28 — `data`
+- [Cloud AI & Data Engineer – Databricks m/w/d - remote - deutschlandweit](https://himalayas.app/companies/23data-gmbh/jobs/cloud-ai-data-engineer-databricks-m-w-d-remote-deutschlandweit) — 2026-12-28 — `ai`, `data`
+- [Technical Sales Engineer](https://himalayas.app/companies/rfoptix/jobs/technical-sales-engineer) — 2026-12-28 — `data`
