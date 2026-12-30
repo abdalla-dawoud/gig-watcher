@@ -1,24 +1,32 @@
-# Gig digest — 2026-12-29 15:30 UTC
+# Gig digest — 2026-12-30 14:47 UTC
 
-17 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
+25 new match(es) for: python, junior, entry, ai, machine learning, llm, arabic, backend, automation, data, chatbot
 
 
-## Himalayas (17)
+## Himalayas (25)
 
-- [Engineering Manager, Observability](https://himalayas.app/companies/together-ai/jobs/engineering-manager-observability) — 2026-12-29 — `ai`
-- [Business Process Analyst Senior](https://himalayas.app/companies/general-dynamics-information-technology/jobs/business-process-analyst-senior-6646652723) — 2026-12-29 — `data`
-- [Python Backend Developer](https://himalayas.app/companies/oowlish-technology/jobs/python-backend-developer) — 2026-12-29 — `python`, `backend`
-- [FP&A Systems Manager](https://himalayas.app/companies/highlevel/jobs/fp-a-systems-manager) — 2026-12-29 — `ai`
-- [Senior Software Engineer — Infra Agent Systems Remote India](https://himalayas.app/companies/together-ai/jobs/senior-software-engineer-infra-agent-systems-remote-india) — 2026-12-29 — `ai`
-- [Manager, Data Protection](https://himalayas.app/companies/centene-corporation/jobs/manager-data-protection) — 2026-12-29 — `data`
-- [VP, Activate Strategic Partnership Growth](https://himalayas.app/companies/vi/jobs/vp-activate-strategic-partnership-growth) — 2026-12-29 — `ai`
-- [AI Image Data Collection – Freelance Opportunity](https://himalayas.app/companies/lxt/jobs/ai-image-data-collection-freelance-opportunity) — 2026-12-29 — `ai`, `data`
-- [Data Scientist, NLP and Azure](https://himalayas.app/companies/exl/jobs/data-scientist-nlp-and-azure) — 2026-12-29 — `llm`, `data`
-- [Director of Enterprise Data](https://himalayas.app/companies/insightsoftware/jobs/director-of-enterprise-data) — 2026-12-29 — `data`
-- [Analyst, Data Analytics](https://himalayas.app/companies/cardinal-health/jobs/analyst-data-analytics) — 2026-12-29 — `ai`, `data`
-- [Professional, Innovate & AMS Services Director](https://himalayas.app/companies/rimini-street-inc/jobs/professional-innovate-ams-services-director-5890507840) — 2026-12-29 — `ai`
-- [Maternal Fetal Medicine physician for peer reviews](https://himalayas.app/companies/commence-llc/jobs/maternal-fetal-medicine-physician-for-peer-reviews) — 2026-12-29 — `data`
-- [Staff AI Engineer (L4)](https://himalayas.app/companies/wex/jobs/staff-ai-engineer-l4) — 2026-12-29 — `ai`
-- [Recruiter](https://himalayas.app/companies/browserstack/jobs/recruiter-3963114456) — 2026-12-29 — `data`
-- [Customer Lifecycle Marketing Manager](https://himalayas.app/companies/dot-compliance/jobs/customer-lifecycle-marketing-manager-7378512641) — 2026-12-29 — `data`
-- [Associate Data and AI Engineer](https://himalayas.app/companies/ohiohealth/jobs/associate-data-and-ai-engineer) — 2026-12-29 — `ai`, `data`
+- [Forward Deployed Marketing Engineer](https://himalayas.app/companies/improvado/jobs/forward-deployed-marketing-engineer-5442826034) — 2026-12-30 — `ai`, `data`
+- [Process Analyst (Physician Billing)](https://himalayas.app/companies/r1-rcm/jobs/process-analyst-physician-billing) — 2026-12-30 — `ai`, `automation`
+- [[Job - 31491] Specialist (Tech Lead), .NET Developer, Brasil](https://himalayas.app/companies/ci-t/jobs/job-31491-specialist-tech-lead-net-developer-brasil) — 2026-12-30 — `ai`
+- [Analista de Cibersegurança Junior — Defensive Cybersecurity](https://himalayas.app/companies/altas-networks-telecom-ltda/jobs/analista-de-ciberseguranca-junior-defensive-cybersecurity) — 2026-12-30 — `junior`
+- [Marketing AI & Automation Engineer](https://himalayas.app/companies/jama-software/jobs/marketing-ai-automation-engineer) — 2026-12-30 — `ai`, `automation`
+- [Product Manager - Terminology Platform](https://himalayas.app/companies/imo-health/jobs/product-manager-terminology-platform) — 2026-12-30 — `data`
+- [Lead Developer - IT](https://himalayas.app/companies/wns-global-services/jobs/lead-developer-it) — 2026-12-30 — `data`
+- [Marketing Mix Modeling Expert](https://himalayas.app/companies/improvado/jobs/marketing-mix-modeling-expert-629346513) — 2026-12-30 — `ai`, `data`
+- [Senior Lead Data Scientist, Graph & Forecasting](https://himalayas.app/companies/dynata/jobs/senior-lead-data-scientist-graph-forecasting) — 2026-12-30 — `data`
+- [Principal AI Factory Infrastructure Lead](https://himalayas.app/companies/nvidia/jobs/principal-ai-factory-infrastructure-lead) — 2026-12-30 — `ai`
+- [Senior Security Engineer - Detection & Response (m/f/x)](https://himalayas.app/companies/finn-com/jobs/senior-security-engineer-detection-response-m-f-x) — 2026-12-30 — `data`
+- [Software Engineer (Cloud / Distributed / Java / Python) (Bangalore, Karnataka, I](https://himalayas.app/companies/netapp/jobs/software-engineer-cloud-distributed-java-python-bangalore-karnataka-i) — 2026-12-30 — `python`, `data`
+- [Lead Detection & Response Engineer](https://himalayas.app/companies/creatio/jobs/lead-detection-response-engineer) — 2026-12-30 — `ai`
+- [[Job-33201] Senior Data Scientist, Brazil](https://himalayas.app/companies/ci-t/jobs/job-33201-senior-data-scientist-brazil) — 2026-12-30 — `ai`, `data`
+- [Enterprise Account Executive - EMEA](https://himalayas.app/companies/arangodb/jobs/enterprise-account-executive-emea) — 2026-12-30 — `ai`
+- [Account Executive, Breadth Accounts](https://himalayas.app/companies/verily/jobs/account-executive-breadth-accounts) — 2026-12-30 — `ai`, `data`
+- [Product Strategy Lead](https://himalayas.app/companies/dms-international/jobs/product-strategy-lead) — 2026-12-30 — `data`
+- [AI Service Engineer](https://himalayas.app/companies/ics-ai/jobs/ai-service-engineer) — 2026-12-30 — `ai`
+- [Consumption Pricing Monetization Strategist](https://himalayas.app/companies/lumen-technologies/jobs/consumption-pricing-monetization-strategist) — 2026-12-30 — `ai`, `data`
+- [Data Engineer](https://himalayas.app/companies/valtech-us/jobs/data-engineer-3500669140) — 2026-12-30 — `data`
+- [Senior Backend Engineer](https://himalayas.app/companies/commit/jobs/senior-backend-engineer-2673084966) — 2026-12-30 — `backend`
+- [Enterprise Client Partner, Enterprise AI](https://himalayas.app/companies/micro1/jobs/enterprise-client-partner-enterprise-ai-6686193786) — 2026-12-30 — `ai`
+- [Data Analyst](https://himalayas.app/companies/gathern/jobs/data-analyst) — 2026-12-30 — `data`
+- [Consumption Pricing Monetization Lead](https://himalayas.app/companies/lumen-technologies/jobs/consumption-pricing-monetization-lead) — 2026-12-30 — `ai`, `data`
+- [Associate AI Service Engineer](https://himalayas.app/companies/ics-ai/jobs/associate-ai-service-engineer) — 2026-12-30 — `ai`
